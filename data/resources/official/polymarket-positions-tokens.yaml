@@ -1,0 +1,18 @@
+id: polymarket-positions-tokens
+name: Positions & Tokens
+url: https://docs.polymarket.com/concepts/positions-tokens
+type: documentation
+topics:
+  - oracle
+  - resolution
+  - market-mechanism
+audiences:
+  - beginner
+  - trader
+  - developer
+source_kind: official
+status: active
+description: Official concept page on Polymarket outcome tokens, collateral backing, and how positions behave before and after resolution.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

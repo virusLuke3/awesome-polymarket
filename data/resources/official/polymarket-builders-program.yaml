@@ -1,0 +1,17 @@
+id: polymarket-builders-program
+name: Polymarket Builders Program
+url: https://builders.polymarket.com/
+type: community
+topics:
+  - api
+  - infra
+  - analytics
+audiences:
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official builder hub for grants, leaderboard visibility, API access context, and ecosystem discovery around apps built on Polymarket.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

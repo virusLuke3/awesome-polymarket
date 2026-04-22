@@ -1,0 +1,20 @@
+id: polymarket-neg-risk-ctf-adapter
+name: Polymarket Neg Risk CTF Adapter
+url: https://github.com/Polymarket/neg-risk-ctf-adapter
+type: repository
+topics:
+  - oracle
+  - resolution
+  - market-mechanism
+audiences:
+  - developer
+  - builder
+  - researcher
+source_kind: official
+status: active
+description: Official contracts for multi-outcome negative-risk market structures, useful for understanding Polymarket’s election-style market design.
+repo_url: https://github.com/Polymarket/neg-risk-ctf-adapter
+language: Solidity
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

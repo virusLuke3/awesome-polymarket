@@ -1,0 +1,18 @@
+id: polymarket-discord-support
+name: Polymarket Discord Support Guide
+url: https://help.polymarket.com/en/articles/13364256-how-do-i-contact-support
+type: community
+topics:
+  - trading
+  - research
+  - analytics
+audiences:
+  - beginner
+  - trader
+  - builder
+source_kind: official
+status: active
+description: Official support article that points users to Polymarket’s Discord support flow and safe ways to contact the team.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

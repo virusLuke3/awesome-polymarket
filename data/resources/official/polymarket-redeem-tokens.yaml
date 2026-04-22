@@ -1,0 +1,17 @@
+id: polymarket-redeem-tokens
+name: Redeem Tokens
+url: https://docs.polymarket.com/trading/ctf/redeem
+type: documentation
+topics:
+  - resolution
+  - oracle
+  - market-mechanism
+audiences:
+  - trader
+  - developer
+source_kind: official
+status: active
+description: Official redemption guide for exchanging winning CTF positions into USDC.e after a market has resolved.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

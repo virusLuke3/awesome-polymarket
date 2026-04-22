@@ -6,8 +6,9 @@ from _models import Catalog, ResourceRecord
 
 
 RESEARCH_TYPES = {"blog", "paper", "report"}
-API_TYPES = {"documentation", "repository", "tutorial"}
+API_TYPES = {"documentation", "repository"}
 COMMUNITY_TYPES = {"community", "video"}
+TUTORIAL_TYPES = {"tutorial", "video"}
 
 
 def taxonomy_items(catalog: Catalog, taxonomy_name: str) -> list[dict[str, str]]:
@@ -34,9 +35,18 @@ def has_any_topic(resource: dict, expected: set[str]) -> bool:
     return isinstance(topics, list) and any(topic in expected for topic in topics)
 
 
+def anchor_for(title: str) -> str:
+    return (
+        title.lower()
+        .replace("&", "")
+        .replace(",", "")
+        .replace("/", "")
+        .replace("  ", " ")
+        .replace(" ", "-")
+    )
+
+
 def display_section_for(resource: dict) -> str:
-    if resource.get("source_kind") == "official":
-        return "Official Resources"
     if resource.get("type") == "dashboard":
         return "Dashboards & Analytics"
     if resource.get("type") == "dataset":
@@ -45,10 +55,14 @@ def display_section_for(resource: dict) -> str:
         return "Research & Blogs"
     if has_any_topic(resource, {"oracle", "resolution", "market-mechanism"}):
         return "Oracle, Resolution & Market Mechanism"
-    if resource.get("type") in API_TYPES and has_any_topic(resource, {"api", "clob", "automation"}):
-        return "APIs & SDKs"
+    if resource.get("type") in TUTORIAL_TYPES:
+        return "Tutorials & Examples"
     if resource.get("type") in COMMUNITY_TYPES or resource.get("source_kind") == "community":
         return "Community & Media"
+    if resource.get("source_kind") == "official":
+        return "Official Resources"
+    if resource.get("type") in API_TYPES and has_any_topic(resource, {"api", "clob", "automation"}):
+        return "APIs & SDKs"
     if has_any_topic(resource, {"analytics"}):
         return "Dashboards & Analytics"
     if has_any_topic(resource, {"data"}):
@@ -64,13 +78,17 @@ def grouped_sections(catalog: Catalog) -> list[tuple[str, list[ResourceRecord]]]
     ordered_titles = [
         "Official Resources",
         "APIs & SDKs",
+        "Tutorials & Examples",
         "Market Data & Datasets",
         "Dashboards & Analytics",
         "Research & Blogs",
         "Oracle, Resolution & Market Mechanism",
         "Community & Media",
-        "Related Projects",
+        "Related Prediction Markets",
     ]
+    related_records = buckets.pop("Related Projects", [])
+    if related_records:
+        buckets["Related Prediction Markets"].extend(related_records)
     return [(title, buckets[title]) for title in ordered_titles if buckets.get(title)]
 
 
@@ -136,6 +154,13 @@ def audience_summary_lines(catalog: Catalog) -> list[str]:
     return lines
 
 
+def section_summary_lines(catalog: Catalog) -> list[str]:
+    lines = []
+    for title, records in grouped_sections(catalog):
+        lines.append(f"- [{title}](#{anchor_for(title)}) ({len(records)})")
+    return lines
+
+
 def generate_readme(catalog: Catalog) -> str:
     lines = [
         "# Awesome Polymarket",
@@ -148,6 +173,14 @@ def generate_readme(catalog: Catalog) -> str:
         "",
     ]
     lines.extend(format_resource_line(record) for record in featured_resources(catalog))
+    lines.extend(
+        [
+            "",
+            "## Browse by Section",
+            "",
+        ]
+    )
+    lines.extend(section_summary_lines(catalog))
     lines.extend(
         [
             "",

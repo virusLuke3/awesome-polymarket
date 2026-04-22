@@ -1,0 +1,18 @@
+id: the-oracle-by-polymarket
+name: The Oracle by Polymarket
+url: https://news.polymarket.com/p/welcome-to-the-oracle-by-polymarket
+type: community
+topics:
+  - research
+  - politics
+  - analytics
+audiences:
+  - beginner
+  - trader
+  - researcher
+source_kind: official
+status: active
+description: Official newsletter that turns notable market moves into readable analysis and is one of the best recurring media products in the ecosystem.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

@@ -1,0 +1,20 @@
+id: polymarket-uma-ctf-adapter
+name: Polymarket UMA CTF Adapter
+url: https://github.com/Polymarket/uma-ctf-adapter
+type: repository
+topics:
+  - oracle
+  - resolution
+  - market-mechanism
+audiences:
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official adapter contracts that connect Polymarket markets to UMA’s Optimistic Oracle for decentralized resolution.
+repo_url: https://github.com/Polymarket/uma-ctf-adapter
+license: MIT
+language: Solidity
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

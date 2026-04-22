@@ -1,0 +1,17 @@
+id: polymarket-leaderboard
+name: Polymarket Leaderboard
+url: https://polymarket.com/leaderboard
+type: dashboard
+topics:
+  - analytics
+  - trading
+  - data
+audiences:
+  - trader
+  - researcher
+source_kind: official
+status: active
+description: Official leaderboard for exploring top traders by profit and volume across time windows and market categories.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

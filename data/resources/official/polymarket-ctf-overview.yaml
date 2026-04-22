@@ -1,0 +1,18 @@
+id: polymarket-ctf-overview
+name: Conditional Token Framework
+url: https://docs.polymarket.com/trading/ctf/overview
+type: documentation
+topics:
+  - oracle
+  - resolution
+  - market-mechanism
+audiences:
+  - developer
+  - trader
+  - builder
+source_kind: official
+status: active
+description: Official guide to the Conditional Token Framework that explains how Polymarket tokenizes Yes and No positions onchain.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

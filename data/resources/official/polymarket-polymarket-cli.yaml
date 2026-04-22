@@ -1,0 +1,20 @@
+id: polymarket-polymarket-cli
+name: Polymarket CLI
+url: https://github.com/Polymarket/polymarket-cli
+type: repository
+topics:
+  - api
+  - trading
+  - automation
+audiences:
+  - developer
+  - trader
+  - builder
+source_kind: official
+status: experimental
+description: Official Rust CLI for browsing markets, managing positions, and placing orders from the terminal or scripts.
+repo_url: https://github.com/Polymarket/polymarket-cli
+language: Rust
+requires_api_key: true
+free_or_paid: free
+last_checked: "2026-04-22"

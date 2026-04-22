@@ -1,0 +1,32 @@
+# Save this file under one of:
+# - data/resources/official/
+# - data/resources/community/
+# - data/resources/third-party/
+
+id: example-resource-id
+name: Example Resource
+url: https://example.com/resource
+type: documentation
+topics:
+  - api
+audiences:
+  - developer
+source_kind: third-party
+status: active
+description: One-sentence explanation of what the resource is and why it matters.
+
+# Optional fields
+tags:
+  - quickstart
+maintainer: Example Maintainer
+license: MIT
+language: Python
+repo_url: https://github.com/example/project
+github_stars: 123
+chain: Polygon
+requires_api_key: false
+free_or_paid: free
+notes: Useful extra context that does not belong in the one-line description.
+related_to:
+  - another-resource-id
+last_checked: "2026-04-22"

@@ -1,0 +1,20 @@
+id: pm-wiki
+name: PM Wiki
+url: https://www.pm.wiki/
+type: community
+topics:
+  - research
+  - analytics
+  - trading
+audiences:
+  - beginner
+  - trader
+  - researcher
+source_kind: community
+status: active
+description: Community-maintained wiki and comparison hub for prediction-market platforms, terminology, and ecosystem references.
+tags:
+  - glossary
+  - directory
+requires_api_key: false
+last_checked: "2026-04-22"

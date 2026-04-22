@@ -1,0 +1,21 @@
+id: polymarket-docs
+name: Polymarket Documentation
+url: https://docs.polymarket.com/
+type: documentation
+topics:
+  - api
+  - clob
+  - trading
+audiences:
+  - beginner
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official developer documentation covering APIs, trading concepts, and integration workflows.
+tags:
+  - quickstart
+  - reference
+requires_api_key: false
+chain: Polygon
+last_checked: "2026-04-22"

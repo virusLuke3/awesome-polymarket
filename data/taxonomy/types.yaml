@@ -1,0 +1,31 @@
+items:
+  - id: documentation
+    name: Documentation
+    description: Official or unofficial docs, references, and product explainers.
+  - id: repository
+    name: Repository
+    description: Source code, SDKs, bots, and tooling repositories.
+  - id: blog
+    name: Blog
+    description: Long-form articles, essays, or commentary posts.
+  - id: paper
+    name: Paper
+    description: Academic papers, preprints, and formal research publications.
+  - id: dashboard
+    name: Dashboard
+    description: Interactive analytics pages, leaderboard views, and monitoring tools.
+  - id: dataset
+    name: Dataset
+    description: Downloadable or queryable data collections.
+  - id: tutorial
+    name: Tutorial
+    description: Walkthroughs, examples, notebooks, and getting-started guides.
+  - id: video
+    name: Video
+    description: Recorded talks, explainers, interviews, or demos.
+  - id: community
+    name: Community Resource
+    description: Wikis, forums, chat hubs, and curated community collections.
+  - id: report
+    name: Report
+    description: Research notes, market reports, and analytical summaries.

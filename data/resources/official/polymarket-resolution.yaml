@@ -1,0 +1,21 @@
+id: polymarket-resolution
+name: Polymarket Resolution Concepts
+url: https://docs.polymarket.com/concepts/resolution
+type: documentation
+topics:
+  - oracle
+  - resolution
+  - market-mechanism
+audiences:
+  - trader
+  - developer
+  - researcher
+source_kind: official
+status: active
+description: Official guide to how markets resolve, how disputes work, and how winning positions are redeemed.
+tags:
+  - settlement
+  - oracle
+requires_api_key: false
+chain: Polygon
+last_checked: "2026-04-22"

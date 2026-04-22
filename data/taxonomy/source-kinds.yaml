@@ -1,0 +1,10 @@
+items:
+  - id: official
+    name: Official
+    description: Published by Polymarket or directly maintained by the official team.
+  - id: community
+    name: Community
+    description: Built or maintained by independent community members.
+  - id: third-party
+    name: Third-Party
+    description: Published by external companies, media, or ecosystem partners.

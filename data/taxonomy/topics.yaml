@@ -1,0 +1,43 @@
+items:
+  - id: api
+    name: API
+    description: API usage, authentication, endpoints, and integration references.
+  - id: clob
+    name: CLOB
+    description: Central limit order book concepts, endpoints, and trading primitives.
+  - id: trading
+    name: Trading
+    description: Strategy, execution, fee, and market participation workflows.
+  - id: data
+    name: Data
+    description: Market data, order books, historical trades, and derived datasets.
+  - id: oracle
+    name: Oracle
+    description: Resolution infrastructure, dispute processes, and oracle integrations.
+  - id: resolution
+    name: Resolution
+    description: Market settlement rules, outcomes, and redemption flows.
+  - id: infra
+    name: Infrastructure
+    description: RPC, indexing, hosting, and systems needed to build on Polymarket.
+  - id: research
+    name: Research
+    description: Analysis, studies, and evidence about prediction markets and usage.
+  - id: automation
+    name: Automation
+    description: Bots, agents, alerting, and automated workflows.
+  - id: market-mechanism
+    name: Market Mechanism
+    description: Design details around pricing, liquidity, matching, and incentives.
+  - id: sports
+    name: Sports
+    description: Sports market coverage and examples.
+  - id: politics
+    name: Politics
+    description: Political market coverage and election-related material.
+  - id: macro
+    name: Macro
+    description: Macro, finance, and economic prediction-market content.
+  - id: analytics
+    name: Analytics
+    description: Metrics, dashboards, monitoring, and performance analysis.

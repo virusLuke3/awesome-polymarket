@@ -1,0 +1,18 @@
+id: polymarket-community
+name: polymarket.community
+url: https://polymarket.community/
+type: community
+topics:
+  - analytics
+  - trading
+audiences:
+  - beginner
+  - trader
+  - builder
+source_kind: community
+status: experimental
+description: Community hub for prediction-market users focused on discovery, stats, and topic-based interaction around Polymarket.
+maintainer: polymarket.community
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

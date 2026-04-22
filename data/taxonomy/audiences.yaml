@@ -1,0 +1,16 @@
+items:
+  - id: beginner
+    name: Beginner
+    description: Useful for readers getting oriented to Polymarket for the first time.
+  - id: developer
+    name: Developer
+    description: Useful for engineers integrating with APIs, SDKs, or infrastructure.
+  - id: trader
+    name: Trader
+    description: Useful for market participants, execution workflows, and strategy.
+  - id: researcher
+    name: Researcher
+    description: Useful for academic, journalistic, and analytical research.
+  - id: builder
+    name: Builder
+    description: Useful for teams shipping apps, bots, analytics, or data products.

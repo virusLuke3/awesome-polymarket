@@ -1,0 +1,17 @@
+id: quicknode-prediction-markets-2025
+name: Prediction Markets and Beyond
+url: https://blog.quicknode.com/prediction-markets-2025/
+type: blog
+topics:
+  - infra
+  - research
+  - data
+audiences:
+  - builder
+  - researcher
+source_kind: third-party
+status: active
+description: Third-party analysis of prediction-market infrastructure trends that uses Polymarket as a core ecosystem example.
+maintainer: QuickNode
+free_or_paid: free
+last_checked: "2026-04-22"

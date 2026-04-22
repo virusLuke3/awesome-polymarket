@@ -1,0 +1,13 @@
+items:
+  - id: active
+    name: Active
+    description: Currently maintained, reachable, or generally in active use.
+  - id: archived
+    name: Archived
+    description: No longer maintained but still historically useful.
+  - id: experimental
+    name: Experimental
+    description: Early-stage, unstable, or explicitly exploratory.
+  - id: unverified
+    name: Unverified
+    description: Not yet fully vetted by maintainers.

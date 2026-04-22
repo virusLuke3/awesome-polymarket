@@ -1,0 +1,19 @@
+id: polymarket-fees
+name: Polymarket Fees
+url: https://polymarket.com/fees
+type: documentation
+topics:
+  - trading
+  - market-mechanism
+audiences:
+  - trader
+  - builder
+source_kind: official
+status: active
+description: Official fee schedule and fee-model reference for trading across Polymarket market categories.
+tags:
+  - fees
+  - pricing
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

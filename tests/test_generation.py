@@ -30,4 +30,5 @@ def test_index_pages_include_seed_resources() -> None:
 
     assert "## API" in topic_page
     assert "## Developer" in audience_page
-    assert "PM Wiki" in featured_page
+    assert "How Are Prediction Markets Resolved?" in featured_page
+    assert "Building a Polymarket Copy Trading Bot" in featured_page

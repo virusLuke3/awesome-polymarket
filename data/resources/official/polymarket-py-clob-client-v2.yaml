@@ -1,0 +1,20 @@
+id: polymarket-py-clob-client-v2
+name: Polymarket Python CLOB Client v2
+url: https://github.com/Polymarket/py-clob-client-v2
+type: repository
+topics:
+  - api
+  - clob
+  - trading
+audiences:
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official Python SDK for the updated CLOB API with examples for market discovery, pricing, and authenticated trading.
+repo_url: https://github.com/Polymarket/py-clob-client-v2
+license: MIT
+language: Python
+requires_api_key: true
+free_or_paid: free
+last_checked: "2026-04-22"

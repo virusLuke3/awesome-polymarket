@@ -1,0 +1,18 @@
+id: augur-reboot
+name: Augur
+url: https://augur.net/
+type: documentation
+topics:
+  - trading
+  - politics
+  - research
+audiences:
+  - beginner
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Long-running decentralized prediction-market protocol that remains an important reference point for Polymarket’s place in the ecosystem.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

@@ -1,0 +1,17 @@
+id: political-uncertainty-and-credit-risk
+name: Political Uncertainty and Credit Risk
+url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5163719
+type: paper
+topics:
+  - research
+  - politics
+  - macro
+audiences:
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: SSRN paper using Polymarket political contracts to model geopolitical uncertainty and sovereign credit risk.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

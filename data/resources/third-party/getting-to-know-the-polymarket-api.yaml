@@ -1,0 +1,18 @@
+id: getting-to-know-the-polymarket-api
+name: Getting to Know the Polymarket API
+url: https://www.youtube.com/watch?v=9t2F7oQQkpA
+type: video
+topics:
+  - api
+  - data
+  - analytics
+audiences:
+  - beginner
+  - developer
+source_kind: third-party
+status: active
+description: A practical video walkthrough of the main Polymarket APIs that helps new builders orient themselves before writing code.
+maintainer: wangr
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

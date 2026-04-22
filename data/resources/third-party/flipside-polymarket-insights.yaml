@@ -1,0 +1,19 @@
+id: flipside-polymarket-insights
+name: Polymarket Insights
+url: https://flipsidecrypto.xyz/Ario/polymarket-insights-UZ3iq8
+type: dashboard
+topics:
+  - analytics
+  - data
+  - trading
+audiences:
+  - trader
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Flipside dashboard for tracking Polymarket trade flow, volume, and user activity from an onchain analytics perspective.
+maintainer: Flipside
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

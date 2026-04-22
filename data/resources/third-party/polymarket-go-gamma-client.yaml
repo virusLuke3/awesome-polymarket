@@ -1,0 +1,19 @@
+id: polymarket-go-gamma-client
+name: polymarket-go-gamma-client
+url: https://github.com/ivanzzeth/polymarket-go-gamma-client
+type: repository
+topics:
+  - api
+  - data
+  - trading
+audiences:
+  - developer
+  - builder
+source_kind: third-party
+status: active
+description: Go client for the Gamma REST API that is handy for backend services and data ingestion jobs written outside the JavaScript and Python ecosystems.
+repo_url: https://github.com/ivanzzeth/polymarket-go-gamma-client
+language: Go
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

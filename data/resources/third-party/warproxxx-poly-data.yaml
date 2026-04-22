@@ -1,0 +1,20 @@
+id: warproxxx-poly-data
+name: poly_data
+url: https://github.com/warproxxx/poly_data
+type: repository
+topics:
+  - data
+  - research
+  - infra
+audiences:
+  - developer
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: End-to-end pipeline for collecting Polymarket markets, scraped fills, and processed trade data into analysis-ready outputs.
+repo_url: https://github.com/warproxxx/poly_data
+language: Python
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

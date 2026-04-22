@@ -1,0 +1,19 @@
+id: sii-wangzj-polymarket-data-dataset
+name: Polymarket_data Dataset
+url: https://huggingface.co/datasets/SII-WANGZJ/Polymarket_data
+type: dataset
+topics:
+  - data
+  - research
+  - analytics
+audiences:
+  - researcher
+  - developer
+  - builder
+source_kind: third-party
+status: active
+description: Large hosted Polymarket dataset on Hugging Face with processed trade records and analysis-ready tables for empirical work.
+maintainer: SII-WANGZJ
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

@@ -1,0 +1,19 @@
+id: polymarket-gamma-client
+name: polymarket-gamma
+url: https://github.com/0xJord4n/polymarket-gamma
+type: repository
+topics:
+  - api
+  - data
+  - trading
+audiences:
+  - developer
+  - builder
+source_kind: third-party
+status: active
+description: Type-safe TypeScript client for the Gamma API that is useful for market discovery, events, tags, and read-only integrations.
+repo_url: https://github.com/0xJord4n/polymarket-gamma
+language: TypeScript
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

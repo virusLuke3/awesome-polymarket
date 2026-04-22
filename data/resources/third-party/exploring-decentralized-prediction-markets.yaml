@@ -1,0 +1,17 @@
+id: exploring-decentralized-prediction-markets
+name: Exploring Decentralized Prediction Markets
+url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5910522
+type: paper
+topics:
+  - research
+  - trading
+  - analytics
+audiences:
+  - researcher
+  - trader
+source_kind: third-party
+status: active
+description: SSRN paper on Polymarket accuracy, trader skill, and bias using a very large trade-level dataset.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

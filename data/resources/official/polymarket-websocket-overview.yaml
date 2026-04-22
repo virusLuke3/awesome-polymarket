@@ -1,0 +1,17 @@
+id: polymarket-websocket-overview
+name: Polymarket WebSocket Overview
+url: https://docs.polymarket.com/market-data/websocket/overview
+type: documentation
+topics:
+  - api
+  - clob
+  - data
+audiences:
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official reference for real-time market, user, sports, and live-data WebSocket feeds used by trading and monitoring tools.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

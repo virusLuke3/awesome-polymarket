@@ -1,0 +1,18 @@
+id: dune-polymarket-overview
+name: Polymarket Overview
+url: https://dune.com/queries/6201245
+type: dashboard
+topics:
+  - analytics
+  - data
+  - trading
+audiences:
+  - trader
+  - researcher
+source_kind: third-party
+status: active
+description: Dune query that surfaces a compact Polymarket overview for ecosystem monitoring and quick exploratory analysis.
+maintainer: Dune
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

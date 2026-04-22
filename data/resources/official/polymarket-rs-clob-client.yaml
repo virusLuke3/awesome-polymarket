@@ -1,0 +1,20 @@
+id: polymarket-rs-clob-client
+name: Polymarket Rust CLOB Client
+url: https://github.com/Polymarket/rs-clob-client
+type: repository
+topics:
+  - api
+  - clob
+  - trading
+audiences:
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official Rust SDK for typed CLOB requests, WebSocket streaming, and authenticated trading integrations.
+repo_url: https://github.com/Polymarket/rs-clob-client
+license: MIT
+language: Rust
+requires_api_key: true
+free_or_paid: free
+last_checked: "2026-04-22"

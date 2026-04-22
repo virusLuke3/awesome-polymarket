@@ -1,0 +1,19 @@
+id: dune-polymarket-activity-volume
+name: Polymarket - Activity and Volume
+url: https://dune.com/filarm/polymarket-activity
+type: dashboard
+topics:
+  - analytics
+  - data
+  - trading
+audiences:
+  - trader
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Dune dashboard focused on Polymarket trading activity and volume trends for a quick ecosystem-level pulse check.
+maintainer: Dune
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

@@ -1,0 +1,18 @@
+id: dune-polymarket-leaderboard
+name: Polymarket Leaderboard
+url: https://dune.com/genejp999/polymarket-leaderboard
+type: dashboard
+topics:
+  - analytics
+  - trading
+  - data
+audiences:
+  - trader
+  - researcher
+source_kind: third-party
+status: active
+description: Community Dune dashboard for ranking top Polymarket wallets and comparing trader performance at a glance.
+maintainer: Dune
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

@@ -1,0 +1,19 @@
+id: dune-polymarket-trader-pnl
+name: Polymarket Trader PnL
+url: https://dune.com/defioasis/polymarket-pnl
+type: dashboard
+topics:
+  - analytics
+  - trading
+  - data
+audiences:
+  - trader
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Dune dashboard that focuses on Polymarket trader profit and loss, making wallet-level performance analysis easier.
+maintainer: Dune
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

@@ -1,0 +1,17 @@
+id: polymarket-home
+name: Polymarket
+url: https://polymarket.com/
+type: documentation
+topics:
+  - trading
+  - politics
+  - sports
+audiences:
+  - beginner
+  - trader
+source_kind: official
+status: active
+description: The main Polymarket product site is the canonical entry point for browsing live markets and understanding the platform’s breadth.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

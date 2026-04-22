@@ -1,0 +1,21 @@
+id: sii-wangzj-polymarket-data-repo
+name: Polymarket_data Repository
+url: https://github.com/SII-WANGZJ/Polymarket_data
+type: repository
+topics:
+  - data
+  - research
+  - infra
+audiences:
+  - developer
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Repository for a large-scale Polymarket data toolkit with collection scripts, processing code, and research-oriented transforms.
+repo_url: https://github.com/SII-WANGZJ/Polymarket_data
+language: Python
+license: MIT
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

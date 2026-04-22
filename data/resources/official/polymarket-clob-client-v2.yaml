@@ -1,0 +1,20 @@
+id: polymarket-clob-client-v2
+name: Polymarket CLOB Client v2
+url: https://github.com/Polymarket/clob-client-v2
+type: repository
+topics:
+  - api
+  - clob
+  - trading
+audiences:
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official TypeScript SDK for the modern CLOB API, covering market data, authentication, and order workflows.
+repo_url: https://github.com/Polymarket/clob-client-v2
+license: MIT
+language: TypeScript
+requires_api_key: true
+free_or_paid: free
+last_checked: "2026-04-22"

@@ -1,0 +1,17 @@
+id: polymarket-help-center
+name: Polymarket Help Center
+url: https://help.polymarket.com/
+type: documentation
+topics:
+  - trading
+  - resolution
+  - market-mechanism
+audiences:
+  - beginner
+  - trader
+source_kind: official
+status: active
+description: Official support hub for onboarding, market rules, fees, troubleshooting, and common operational questions.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

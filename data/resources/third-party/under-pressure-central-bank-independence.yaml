@@ -1,0 +1,17 @@
+id: under-pressure-central-bank-independence
+name: Under Pressure? Central Bank Independence Meets Blockchain Prediction Markets
+url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5366862
+type: paper
+topics:
+  - research
+  - macro
+  - trading
+audiences:
+  - researcher
+  - trader
+source_kind: third-party
+status: active
+description: SSRN paper using Polymarket data to study rate expectations and beliefs around central bank independence.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

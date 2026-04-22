@@ -1,0 +1,20 @@
+id: poly-websockets
+name: poly-websockets
+url: https://github.com/nevuamarkets/poly-websockets
+type: repository
+topics:
+  - api
+  - automation
+  - data
+audiences:
+  - developer
+  - trader
+  - builder
+source_kind: third-party
+status: active
+description: Plug-and-play WebSocket tooling for Polymarket price alerts that lowers the setup cost for live market monitoring.
+repo_url: https://github.com/nevuamarkets/poly-websockets
+language: TypeScript
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

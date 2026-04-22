@@ -1,0 +1,18 @@
+id: chainstack-polymarket-api-guide
+name: Polymarket API for Developers
+url: https://medium.com/chainstack/polymarket-api-for-developers-data-clob-and-polygon-rpc-b03e137d0500
+type: tutorial
+topics:
+  - api
+  - clob
+  - infra
+audiences:
+  - developer
+  - builder
+source_kind: third-party
+status: active
+description: Chainstack’s technical walkthrough is a compact overview of Polymarket’s data, CLOB, and Polygon infrastructure layers for developers.
+maintainer: Chainstack
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

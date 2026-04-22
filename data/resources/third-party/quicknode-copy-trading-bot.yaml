@@ -1,0 +1,19 @@
+id: quicknode-copy-trading-bot
+name: Building a Polymarket Copy Trading Bot
+url: https://www.quicknode.com/guides/defi/polymarket-copy-trading-bot
+type: tutorial
+topics:
+  - api
+  - automation
+  - trading
+audiences:
+  - developer
+  - trader
+  - builder
+source_kind: third-party
+status: active
+description: QuickNode’s guide walks through a concrete Polymarket bot implementation for monitoring wallets and mirroring trades in real time.
+maintainer: QuickNode
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

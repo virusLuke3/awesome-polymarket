@@ -1,0 +1,17 @@
+id: manifold-markets
+name: Manifold
+url: https://manifold.markets/
+type: documentation
+topics:
+  - trading
+  - politics
+  - sports
+audiences:
+  - beginner
+  - trader
+source_kind: third-party
+status: active
+description: Play-money prediction market platform that provides a useful contrast to Polymarket’s real-money, onchain model.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

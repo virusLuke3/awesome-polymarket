@@ -1,0 +1,19 @@
+id: dune-livefetch-polymarket-markets-data
+name: Polymarket Markets Data with Dune LiveFetch
+url: https://dune.com/blog/polymarket-markets-data-a-success-story-for-livefetch-functions
+type: tutorial
+topics:
+  - api
+  - data
+  - analytics
+audiences:
+  - developer
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Dune’s write-up shows how to combine Gamma API metadata with onchain data to build richer Polymarket analytics workflows.
+maintainer: Dune
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

@@ -1,0 +1,19 @@
+id: polymarket-kit
+name: polymarket-kit
+url: https://github.com/HuakunShen/polymarket-kit
+type: repository
+topics:
+  - api
+  - clob
+  - trading
+audiences:
+  - developer
+  - builder
+source_kind: third-party
+status: active
+description: Fully typed SDK and proxy toolkit for Polymarket that helps builders work with the API through a cleaner TypeScript interface.
+repo_url: https://github.com/HuakunShen/polymarket-kit
+language: TypeScript
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

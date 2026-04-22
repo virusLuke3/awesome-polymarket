@@ -1,0 +1,18 @@
+id: polymarket-subgraph-overview
+name: Polymarket Subgraph Overview
+url: https://docs.polymarket.com/developers/subgraph/overview
+type: documentation
+topics:
+  - data
+  - infra
+  - analytics
+audiences:
+  - developer
+  - researcher
+  - builder
+source_kind: official
+status: active
+description: Official GraphQL entry point for indexed onchain positions, orders, activity, open interest, and PnL data.
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

@@ -1,0 +1,19 @@
+id: dune-polymarket-builders
+name: Polymarket Builders
+url: https://dune.com/datadashboards/polymarket-builders
+type: dashboard
+topics:
+  - analytics
+  - trading
+  - data
+audiences:
+  - builder
+  - trader
+  - researcher
+source_kind: third-party
+status: active
+description: Dune dashboard for tracking the builder ecosystem around Polymarket, including app activity and builder-program context.
+maintainer: Dune
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

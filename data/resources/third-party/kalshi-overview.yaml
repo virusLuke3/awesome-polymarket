@@ -1,0 +1,17 @@
+id: kalshi-overview
+name: What is Kalshi?
+url: https://help.kalshi.com/kalshi-101/what-is-kalshi
+type: documentation
+topics:
+  - trading
+  - politics
+  - macro
+audiences:
+  - beginner
+  - trader
+source_kind: third-party
+status: active
+description: Official Kalshi overview page that helps readers compare Polymarket with the leading regulated U.S. event-contract exchange.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

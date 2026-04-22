@@ -1,0 +1,17 @@
+id: anatomy-of-polymarket-2024-election
+name: The Anatomy of Polymarket
+url: https://arxiv.org/abs/2603.03136
+type: paper
+topics:
+  - research
+  - trading
+  - analytics
+audiences:
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Academic paper analyzing Polymarket’s 2024 U.S. presidential market at transaction level with a careful volume decomposition.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

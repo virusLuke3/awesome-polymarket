@@ -1,0 +1,19 @@
+id: dune-polymarket-markets-data
+name: Polymarket Markets Data
+url: https://dune.com/queries/3999457
+type: dashboard
+topics:
+  - analytics
+  - data
+  - research
+audiences:
+  - researcher
+  - developer
+  - builder
+source_kind: third-party
+status: active
+description: Dune query for joining Gamma metadata and onchain trade data to study market-level Polymarket behavior in more detail.
+maintainer: Dune
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

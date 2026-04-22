@@ -1,0 +1,18 @@
+id: polydata-trade-capture-2026-03-05
+name: Polymarket Trade Capture (5 Mar 2026)
+url: https://huggingface.co/datasets/PolyData/polymarket_trade_capture_5Mar2026
+type: dataset
+topics:
+  - data
+  - trading
+  - analytics
+audiences:
+  - researcher
+  - developer
+source_kind: third-party
+status: active
+description: Public trade-capture dataset for Polymarket fills that is useful for backtesting, microstructure analysis, and offline modeling.
+maintainer: PolyData
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

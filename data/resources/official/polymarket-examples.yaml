@@ -1,0 +1,20 @@
+id: polymarket-examples
+name: Polymarket Examples
+url: https://github.com/Polymarket/examples
+type: repository
+topics:
+  - api
+  - clob
+  - trading
+audiences:
+  - developer
+  - builder
+source_kind: official
+status: active
+description: Official example repository with working code for integrating market data and trading flows into real applications.
+repo_url: https://github.com/Polymarket/examples
+license: MIT
+language: TypeScript
+requires_api_key: false
+free_or_paid: free
+last_checked: "2026-04-22"

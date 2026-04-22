@@ -1,0 +1,17 @@
+id: unravelling-the-probabilistic-forest
+name: Unravelling the Probabilistic Forest
+url: https://arxiv.org/abs/2508.03474
+type: paper
+topics:
+  - research
+  - market-mechanism
+  - trading
+audiences:
+  - researcher
+  - builder
+source_kind: third-party
+status: active
+description: Research paper on arbitrage in Polymarket, including both market rebalancing and combinatorial arbitrage opportunities.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-04-22"

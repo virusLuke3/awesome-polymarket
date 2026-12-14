@@ -19,7 +19,7 @@ This repository stores each resource exactly once as YAML, validates metadata ag
 - [APIs & SDKs](#apis-sdks) (4)
 - [Tutorials & Examples](#tutorials-examples) (4)
 - [Market Data & Datasets](#market-data-datasets) (4)
-- [Dashboards & Analytics](#dashboards-analytics) (8)
+- [Dashboards & Analytics](#dashboards-analytics) (9)
 - [Research & Blogs](#research-blogs) (7)
 - [Oracle, Resolution & Market Mechanism](#oracle-resolution-market-mechanism) (9)
 - [Community & Media](#community-media) (5)
@@ -30,7 +30,7 @@ This repository stores each resource exactly once as YAML, validates metadata ag
 - [API](docs/by-topic.md#api) (17)
 - [CLOB](docs/by-topic.md#clob) (9)
 - [Trading](docs/by-topic.md#trading) (32)
-- [Data](docs/by-topic.md#data) (21)
+- [Data](docs/by-topic.md#data) (22)
 - [Oracle](docs/by-topic.md#oracle) (7)
 - [Resolution](docs/by-topic.md#resolution) (8)
 - [Infrastructure](docs/by-topic.md#infra) (6)
@@ -40,14 +40,14 @@ This repository stores each resource exactly once as YAML, validates metadata ag
 - [Sports](docs/by-topic.md#sports) (2)
 - [Politics](docs/by-topic.md#politics) (6)
 - [Macro](docs/by-topic.md#macro) (3)
-- [Analytics](docs/by-topic.md#analytics) (21)
+- [Analytics](docs/by-topic.md#analytics) (22)
 
 ## Browse by Audience
 
 - [Beginner](docs/by-audience.md#beginner) (13)
 - [Developer](docs/by-audience.md#developer) (29)
-- [Trader](docs/by-audience.md#trader) (27)
-- [Researcher](docs/by-audience.md#researcher) (27)
+- [Trader](docs/by-audience.md#trader) (28)
+- [Researcher](docs/by-audience.md#researcher) (28)
 - [Builder](docs/by-audience.md#builder) (37)
 
 ## Official Resources
@@ -86,6 +86,7 @@ This repository stores each resource exactly once as YAML, validates metadata ag
 
 ## Dashboards & Analytics
 
+- [PerpMeter Polymarket Meter](https://perpmeter.com/polymarket/): Dashboard that tracks how profitable Polymarket wallets are positioned on live Bitcoin markets and turns it into an up, down or neutral meter. (third-party)
 - [Polymarket - Activity and Volume](https://dune.com/filarm/polymarket-activity): Dune dashboard focused on Polymarket trading activity and volume trends for a quick ecosystem-level pulse check. (third-party)
 - [Polymarket Builders](https://dune.com/datadashboards/polymarket-builders): Dune dashboard for tracking the builder ecosystem around Polymarket, including app activity and builder-program context. (third-party)
 - [Polymarket Insights](https://flipsidecrypto.xyz/Ario/polymarket-insights-UZ3iq8): Flipside dashboard for tracking Polymarket trade flow, volume, and user activity from an onchain analytics perspective. (third-party)

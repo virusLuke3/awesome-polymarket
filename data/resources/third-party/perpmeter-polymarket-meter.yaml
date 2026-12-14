@@ -1,0 +1,16 @@
+id: perpmeter-polymarket-meter
+name: PerpMeter Polymarket Meter
+url: https://perpmeter.com/polymarket/
+type: dashboard
+topics:
+  - analytics
+  - data
+audiences:
+  - trader
+  - researcher
+source_kind: third-party
+status: active
+description: Dashboard that tracks how profitable Polymarket wallets are positioned on live Bitcoin markets and turns it into an up, down or neutral meter.
+free_or_paid: free
+requires_api_key: false
+last_checked: "2026-12-15"

@@ -80,6 +80,7 @@ Strategy, execution, fee, and market participation workflows.
 Market data, order books, historical trades, and derived datasets.
 
 - [Getting to Know the Polymarket API](https://www.youtube.com/watch?v=9t2F7oQQkpA): A practical video walkthrough of the main Polymarket APIs that helps new builders orient themselves before writing code. (third-party)
+- [PerpMeter Polymarket Meter](https://perpmeter.com/polymarket/): Dashboard that tracks how profitable Polymarket wallets are positioned on live Bitcoin markets and turns it into an up, down or neutral meter. (third-party)
 - [poly-websockets](https://github.com/nevuamarkets/poly-websockets): Plug-and-play WebSocket tooling for Polymarket price alerts that lowers the setup cost for live market monitoring. (third-party)
 - [poly_data](https://github.com/warproxxx/poly_data): End-to-end pipeline for collecting Polymarket markets, scraped fills, and processed trade data into analysis-ready outputs. (third-party)
 - [Polymarket - Activity and Volume](https://dune.com/filarm/polymarket-activity): Dune dashboard focused on Polymarket trading activity and volume trends for a quick ecosystem-level pulse check. (third-party)
@@ -212,6 +213,7 @@ Metrics, dashboards, monitoring, and performance analysis.
 
 - [Exploring Decentralized Prediction Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5910522): SSRN paper on Polymarket accuracy, trader skill, and bias using a very large trade-level dataset. (third-party)
 - [Getting to Know the Polymarket API](https://www.youtube.com/watch?v=9t2F7oQQkpA): A practical video walkthrough of the main Polymarket APIs that helps new builders orient themselves before writing code. (third-party)
+- [PerpMeter Polymarket Meter](https://perpmeter.com/polymarket/): Dashboard that tracks how profitable Polymarket wallets are positioned on live Bitcoin markets and turns it into an up, down or neutral meter. (third-party)
 - [PM Wiki](https://www.pm.wiki/): Community-maintained wiki and comparison hub for prediction-market platforms, terminology, and ecosystem references. (community)
 - [Polymarket - Activity and Volume](https://dune.com/filarm/polymarket-activity): Dune dashboard focused on Polymarket trading activity and volume trends for a quick ecosystem-level pulse check. (third-party)
 - [Polymarket Builders](https://dune.com/datadashboards/polymarket-builders): Dune dashboard for tracking the builder ecosystem around Polymarket, including app activity and builder-program context. (third-party)
